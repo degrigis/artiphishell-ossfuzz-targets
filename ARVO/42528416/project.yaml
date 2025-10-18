@@ -1,0 +1,14 @@
+auto_ccs:
+- rstory@freesnmp.com
+- fenner@gmail.com
+- bvanassche@acm.org
+- magfr@lysator.liu.se
+- david@adalogics.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: http://www.net-snmp.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528416.git
+primary_contact: hardaker@users.sourceforge.net

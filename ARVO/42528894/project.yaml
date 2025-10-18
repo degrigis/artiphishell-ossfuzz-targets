@@ -1,0 +1,10 @@
+auto_ccs:
+- p.antoine@catenacyber.fr
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/google/glog
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528894.git
+primary_contact: sergiu.deitsch@gmail.com

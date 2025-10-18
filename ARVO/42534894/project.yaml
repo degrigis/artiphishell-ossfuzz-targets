@@ -1,0 +1,14 @@
+auto_ccs:
+- lemire@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://simdjson.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534894.git
+primary_contact: pauldreikossfuzz@gmail.com
+sanitizers:
+- address
+- undefined
+- memory

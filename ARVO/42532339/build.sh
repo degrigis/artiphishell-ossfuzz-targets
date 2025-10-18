@@ -1,0 +1,2 @@
+
+. oss-fuzz/build.sh

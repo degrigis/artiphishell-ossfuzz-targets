@@ -1,0 +1,14 @@
+architectures:
+- x86_64
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/tbeu/matio
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42529484.git
+primary_contact: t-beu@users.sourceforge.net
+sanitizers:
+- address
+- memory
+- undefined

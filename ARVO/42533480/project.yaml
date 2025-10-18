@@ -1,0 +1,15 @@
+auto_ccs:
+- jhuoponen@google.com
+- jzern@google.com
+- wtc@google.com
+- yunqingwang@google.com
+homepage: https://aomedia.org/av1-features/get-started/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42533480.git
+primary_contact: urvang@google.com
+sanitizers:
+- address
+- memory
+- undefined
+vendor_ccs:
+- twsmith@mozilla.com

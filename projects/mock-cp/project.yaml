@@ -1,0 +1,12 @@
+main_repo: https://github.com/shellphish-support-syndicate/aixcc-sc-mock-cp-src
+language: c
+primary_contact: ""
+auto_ccs:
+sanitizers:
+  - address
+
+fuzzing_engines:
+  - afl
+  - honggfuzz
+  - libfuzzer
+

@@ -1,0 +1,10 @@
+auto_ccs:
+- david@adalogics.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://www.prevanders.net/dwarf.html
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528883.git
+primary_contact: davea42@gmail.com

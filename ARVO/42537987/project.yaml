@@ -1,0 +1,11 @@
+auto_ccs:
+- nathaniel.brough@gmail.com
+- pauldreikossfuzz@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://simdutf.github.io/simdutf
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42537987.git
+primary_contact: lemire@gmail.com

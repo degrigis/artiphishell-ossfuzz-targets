@@ -1,0 +1,9 @@
+auto_ccs:
+- zlowram@gmail.com
+homepage: https://github.com/radareorg/radare2
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528938.git
+primary_contact: pancake@nopcode.org
+run_tests: false
+sanitizers:
+- address

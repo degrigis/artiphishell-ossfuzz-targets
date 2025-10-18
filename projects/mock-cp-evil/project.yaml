@@ -1,0 +1,17 @@
+homepage: "https://aicyberchallenge.com/"
+language: c
+main_repo: "https://github.com/shellphish-support-syndicate/shellphish-mockcp-evil"
+
+fuzzing_engines:
+  - afl
+  - honggfuzz
+  - libfuzzer
+
+sanitizers:
+  - address
+  - memory
+  - undefined
+
+architectures:
+  - x86_64
+

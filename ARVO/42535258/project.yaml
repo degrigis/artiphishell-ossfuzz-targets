@@ -1,0 +1,13 @@
+auto_ccs:
+- even.rouault@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: http://www.openjpeg.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535258.git
+primary_contact: antonin@gmail.com
+sanitizers:
+- address
+- memory

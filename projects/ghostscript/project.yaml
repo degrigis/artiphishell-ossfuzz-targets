@@ -1,0 +1,5 @@
+homepage: "https://ghostscript.com"
+language: c++
+main_repo: "https://github.com/shellphish-support-syndicate/shellphish-ghostscript.git"
+sanitizers:
+  - address

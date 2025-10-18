@@ -1,0 +1,25 @@
+architectures:
+- x86_64
+- i386
+fuzzing_engines:
+- libfuzzer
+- honggfuzz
+- afl
+homepage: http://www.xmlsoft.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42532360.git
+primary_contact: wellnhofer@aevum.de
+sanitizers:
+- address
+- memory
+- undefined
+vendor_ccs:
+- ddkilzer@apple.com
+- benl@google.com
+- product-security@apple.com
+- simon.lewis@apple.com
+- dkishore@apple.com
+- phan@apple.com
+- lglovin@apple.com
+- ebanniettis@apple.com
+- jm.park@apple.com

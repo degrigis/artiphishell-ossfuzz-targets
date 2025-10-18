@@ -1,0 +1,18 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- arifdikici@google.com
+- dichenzhang@google.com
+- harish.mahendrakar@ittiam.com
+- ram.mohan@ittiam.com
+- umang.saini@ittiam.com
+homepage: https://github.com/google/libultrahdr
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535447.git
+primary_contact: dichenzhang@google.com
+sanitizers:
+- address
+- memory
+- undefined:
+    experimental: true

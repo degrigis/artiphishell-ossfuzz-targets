@@ -1,0 +1,17 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- david@adalogics.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: http://www.littlecms.com/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42529931.git
+primary_contact: marti.maria.s@gmail.com
+sanitizers:
+- address
+- undefined
+- memory

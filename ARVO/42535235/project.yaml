@@ -1,0 +1,10 @@
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://www.inchi-trust.org/
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535235.git
+primary_contact: member-info@inchi-trust.org
+sanitizers:
+- address

@@ -1,0 +1,13 @@
+auto_ccs:
+- mholger119@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: http://qpdf.sourceforge.net/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536536.git
+primary_contact: qberkenbilt@gmail.com
+sanitizers:
+- address
+- undefined

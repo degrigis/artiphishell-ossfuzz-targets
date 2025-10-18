@@ -1,0 +1,9 @@
+fuzzing_engines:
+- libfuzzer
+language: jvm
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-mock-cp-java-easy
+sanitizers:
+- address
+vendor_ccs:
+- srikanth.mailbox@gmail.com
+- all.u.ever.know@gmail.com

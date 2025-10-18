@@ -1,0 +1,13 @@
+architectures:
+- i386
+- x86_64
+auto_ccs:
+- mail@joachim-bauch.de
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/strukturag/libheif
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42527431.git
+primary_contact: dirk.farin@gmail.com

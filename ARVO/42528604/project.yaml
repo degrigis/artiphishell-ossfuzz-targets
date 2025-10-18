@@ -1,0 +1,32 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- behdad.esfahbod@gmail.com
+- ebrahim@gnu.org
+- ebraminio@gmail.com
+- grieger@google.com
+- rsheeter@google.com
+- dr.khaled.hosny@gmail.com
+- jfkthame@gmail.com
+- cchapman@adobe.com
+- qxliu@google.com
+- ckitagawa@google.com
+- drott@chromium.org
+- fwang@igalia.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://github.com/harfbuzz/harfbuzz
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528604.git
+primary_contact: harfbuzz-admin@googlegroups.com
+sanitizers:
+- address
+- undefined
+- memory
+vendor_ccs:
+- jmuizelaar@mozilla.com
+- lsalzman@mozilla.com
+- twsmith@mozilla.com

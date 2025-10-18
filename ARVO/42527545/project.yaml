@@ -1,0 +1,13 @@
+auto_ccs:
+- zlowram@gmail.com
+fuzzing_engines:
+- afl
+- libfuzzer
+homepage: https://github.com/seladb/PcapPlusPlus
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42527545.git
+primary_contact: pcapplusplus@gmail.com
+sanitizers:
+- address
+- memory
+- undefined

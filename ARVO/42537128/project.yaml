@@ -1,0 +1,10 @@
+auto_ccs:
+- mlureau@redhat.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/stefanberger/libtpms
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42537128.git
+primary_contact: stefanb@us.ibm.com

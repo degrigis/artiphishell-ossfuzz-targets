@@ -1,0 +1,15 @@
+architectures:
+- x86_64
+auto_ccs:
+- piponazo@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://www.exiv2.org
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42527383.git
+primary_contact: kevinbackhouse@github.com
+sanitizers:
+- address
+- undefined

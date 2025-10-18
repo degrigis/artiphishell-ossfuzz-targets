@@ -1,0 +1,16 @@
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+- centipede
+homepage: https://www.hdfgroup.org/solutions/hdf5/
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42527328.git
+primary_contact: derobins@hdfgroup.org
+sanitizers:
+- address
+- undefined
+- memory
+vendor_ccs:
+- Adam@adalogics.com
+- David@adalogics.com

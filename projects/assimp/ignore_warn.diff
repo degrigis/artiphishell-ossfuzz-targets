@@ -1,0 +1,20 @@
+commit 74f280ba698dc40336cbb2e07f4afe5d04bc870d (HEAD -> master, origin/master, origin/HEAD)
+Author: n132 <xm2146@nyu.edu>
+Date:   Fri Feb 21 15:54:57 2025 -0700
+
+    Update CMakeLists.txt
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 97a3641f..595ca562 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -239,7 +239,8 @@ IF( UNIX )
+   # Use GNUInstallDirs for Unix predefined directories
+   INCLUDE(GNUInstallDirs)
+ ENDIF()
+-
++# n132 add to make sure he target compiles
++SET(CMAKE_CXX_FLAGS " -Wno-error -Wno-ordered-compare-function-pointers -Wno-error=unknown-pragmas -Wno-unused-but-set-variable ${CMAKE_CXX_FLAGS}")
+ # Grouped compiler settings ########################################
+ IF ((CMAKE_C_COMPILER_ID MATCHES "GNU") AND NOT CMAKE_COMPILER_IS_MINGW)
+   IF(NOT ASSIMP_HUNTER_ENABLED)

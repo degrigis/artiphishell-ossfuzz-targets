@@ -1,0 +1,22 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- akshay.ragir@ittiam.com
+- divya.bm@ittiam.com
+- harish.mahendrakar@ittiam.com
+- reshma.rai@ittiam.com
+- saketh.sathuvalli@ittiam.com
+- sandesh.venkatesh@ittiam.com
+- shashank.pathmudi@ittiam.com
+- shreyas.talwekar@ittiam.com
+- tripti.tiwari@ittiam.com
+- yash.patil@ittiam.com
+homepage: https://github.com/ittiam-systems/libxaac
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42531033.git
+primary_contact: harish.mahendrakar@ittiam.com
+sanitizers:
+- address
+- memory
+- undefined

@@ -1,0 +1,22 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- smalyshev@gmail.com
+- nikita.ppv@gmail.com
+- dmitrystogov@gmail.com
+- ilija.tovilo@me.com
+- github@derickrethans.nl
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: http://php.net/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42529661.git
+primary_contact: stas@php.net
+sanitizers:
+- address
+- undefined
+- memory
+view_restrictions: none

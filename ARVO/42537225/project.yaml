@@ -1,0 +1,17 @@
+auto_ccs:
+- alex.gaynor@gmail.com
+- ammar@ammaraskar.com
+- greg@krypto.org
+- pablogsal@python.org
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://python.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42537225.git
+primary_contact: seth@python.org
+sanitizers:
+- address
+- memory
+- undefined

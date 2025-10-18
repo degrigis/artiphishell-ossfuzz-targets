@@ -1,0 +1,15 @@
+auto_ccs:
+- strk@kbt.io
+- lr@pcorp.us
+- p.antoine@catenacyber.fr
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://geos.osgeo.org
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42532863.git
+primary_contact: mtnclimb@gmail.com
+sanitizers:
+- address
+- undefined

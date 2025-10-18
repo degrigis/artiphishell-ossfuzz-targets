@@ -1,0 +1,6 @@
+main_repo: "https://github.com/shellphish-support-syndicate/shellphish-tika"
+language: jvm
+fuzzing_engines:
+- libfuzzer
+sanitizers:
+- address

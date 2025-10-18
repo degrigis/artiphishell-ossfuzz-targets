@@ -1,0 +1,15 @@
+auto_ccs:
+- twsmith@mozilla.com
+- le.businessman@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://speex.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535969.git
+primary_contact: tmatth@videolan.org
+sanitizers:
+- address
+- undefined
+- memory

@@ -1,0 +1,13 @@
+auto_ccs:
+- wenyong.huang@intel.com
+- tianlong.liang@intel.com
+file_github_issue: true
+fuzzing_engines:
+- libfuzzer
+homepage: https://github.com/bytecodealliance/wasm-micro-runtime
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536161.git
+primary_contact: liang.he@intel.com
+sanitizers:
+- address
+- undefined

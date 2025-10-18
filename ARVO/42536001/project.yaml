@@ -1,0 +1,7 @@
+auto_ccs:
+- david@adalogics.com
+- adam@adalogics.com
+homepage: https://www.clusterlabs.org/pacemaker/
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536001.git
+primary_contact: kgaillot@redhat.com

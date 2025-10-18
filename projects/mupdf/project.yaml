@@ -1,0 +1,11 @@
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-mupdf.git
+homepage: "https://www.mupdf.com"
+language: c++
+primary_contact: "n132@shellphish"
+fuzzing_engines:
+  - libfuzzer
+  - afl
+  - honggfuzz
+sanitizers:
+  - address
+  - memory

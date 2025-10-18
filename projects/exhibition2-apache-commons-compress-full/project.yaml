@@ -1,0 +1,7 @@
+homepage: "https://commons.apache.org"
+language: jvm
+main_repo: "https://github.com/apache/commons-compress"
+fuzzing_engines:
+  - libfuzzer
+sanitizers:
+  - address

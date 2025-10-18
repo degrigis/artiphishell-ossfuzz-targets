@@ -1,0 +1,14 @@
+auto_ccs:
+- randy440088@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://github.com/richgel999/miniz
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536108.git
+primary_contact: martin@urbackup.org
+sanitizers:
+- address
+- undefined
+- memory

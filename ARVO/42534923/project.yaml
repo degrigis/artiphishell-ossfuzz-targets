@@ -1,0 +1,20 @@
+auto_ccs:
+- ajsinghyadav00@gmail.com
+- kichan@apache.org
+- bcall@apache.org
+- lhedstrom@gmail.com
+- brian.neradt@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://trafficserver.apache.org
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534923.git
+primary_contact: security@apache.org
+sanitizers:
+- address
+- memory
+- undefined
+vendor_ccs:
+- security@trafficserver.apache.org

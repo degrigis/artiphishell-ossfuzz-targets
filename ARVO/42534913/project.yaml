@@ -1,0 +1,15 @@
+auto_ccs:
+- bshas3@gmail.com
+- samjd1024@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://tukaani.org/xz/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534913.git
+primary_contact: lasse.collin@tukaani.org
+sanitizers:
+- address
+- memory
+- undefined

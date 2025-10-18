@@ -1,0 +1,16 @@
+auto_ccs:
+- devrep@nginx.com
+- andrew@digital-domain.net
+- pkillarjun@protonmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://unit.nginx.org
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536363.git
+primary_contact: xim.andrew@gmail.com
+sanitizers:
+- address
+- memory
+- undefined

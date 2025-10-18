@@ -1,0 +1,14 @@
+auto_ccs:
+- Adam@adalogics.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/ninja-build/ninja
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534851.git
+primary_contact: jhasse@gmail.com
+sanitizers:
+- address
+- undefined
+- memory

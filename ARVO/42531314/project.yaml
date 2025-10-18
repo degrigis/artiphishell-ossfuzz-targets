@@ -1,0 +1,9 @@
+auto_ccs:
+- cmeister2@gmail.com
+homepage: https://github.com/libssh2/libssh2
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42531314.git
+primary_contact: will.cosgrove@gmail.com
+sanitizers:
+- address
+- undefined

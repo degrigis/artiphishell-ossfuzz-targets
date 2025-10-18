@@ -1,0 +1,22 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- kevin899@gmail.com
+- jfkthame@gmail.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: https://github.com/khaledhosny/ots
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534876.git
+primary_contact: dr.khaled.hosny@gmail.com
+sanitizers:
+- address
+- undefined
+- memory
+vendor_ccs:
+- jmuizelaar@mozilla.com
+- lsalzman@mozilla.com
+- twsmith@mozilla.com

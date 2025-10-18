@@ -1,0 +1,14 @@
+architectures:
+- x86_64
+- i386
+fuzzing_engines:
+- libfuzzer
+- afl
+homepage: http://www.pcre.org/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42530341.git
+primary_contact: philip.hazel@gmail.com
+sanitizers:
+- address
+- memory
+- undefined

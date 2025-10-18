@@ -1,0 +1,20 @@
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: http://www.xmlsoft.org/libxslt/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42527012.git
+primary_contact: wellnhofer@aevum.de
+sanitizers:
+- address
+- memory
+- undefined
+vendor_ccs:
+- ddkilzer@apple.com
+- product-security@apple.com
+- schenney@chromium.org
+- dkishore@apple.com
+- phan@apple.com
+- lglovin@apple.com
+- ebanniettis@apple.com

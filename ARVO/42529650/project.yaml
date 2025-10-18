@@ -1,0 +1,14 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- smalyshev@gmail.com
+- nikita.ppv@gmail.com
+homepage: http://php.net/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42529650.git
+primary_contact: stas@php.net
+sanitizers:
+- address
+- undefined
+- memory

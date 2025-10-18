@@ -1,0 +1,15 @@
+auto_ccs:
+- zlowram@gmail.com
+- aleksandrosansan@gmail.com
+coverage_extra_args: -ignore-filename-regex=/libpcap/ -ignore-filename-regex=/PcapPlusPlus/3rdParty/
+fuzzing_engines:
+- afl
+- libfuzzer
+homepage: https://github.com/seladb/PcapPlusPlus
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42530108.git
+primary_contact: pcapplusplus@gmail.com
+sanitizers:
+- address
+- memory
+- undefined

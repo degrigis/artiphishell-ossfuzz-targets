@@ -1,0 +1,10 @@
+architectures:
+- x86_64
+- i386
+homepage: https://github.com/mpv-player/mpv
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535348.git
+primary_contact: kasper93@gmail.com
+sanitizers:
+- address
+- undefined

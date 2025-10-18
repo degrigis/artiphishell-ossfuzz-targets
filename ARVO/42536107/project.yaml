@@ -1,0 +1,16 @@
+auto_ccs:
+- allen.d.winter@gmail.com
+- kent.sutherland@gmail.com
+- ksmurchison@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://github.com/libical/libical
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42536107.git
+primary_contact: tsdgeos@gmail.com
+sanitizers:
+- address
+- memory
+- undefined

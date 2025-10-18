@@ -1,0 +1,16 @@
+auto_ccs:
+- nanang@teluu.com
+- ming@teluu.com
+- riza@teluu.com
+fuzzing_engines:
+- libfuzzer
+- afl
+- honggfuzz
+homepage: www.pjsip.org
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42535147.git
+primary_contact: security@pjsip.org
+sanitizers:
+- address
+- memory
+- undefined

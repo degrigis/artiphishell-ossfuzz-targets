@@ -1,0 +1,26 @@
+architectures:
+- x86_64
+- i386
+auto_ccs:
+- harish.mahendrakar@ittiam.com
+- essick@google.com
+- lajos@google.com
+homepage: https://github.com/ittiam-systems/libavc
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42530453.git
+primary_contact: harish.mahendrakar@ittiam.com
+sanitizers:
+- address
+- memory
+vendor_ccs:
+- adambacchus@google.com
+- ailport@google.com
+- bcreasey@google.com
+- ejorgensen@google.com
+- faerber@google.com
+- greendonald@google.com
+- hamzeh@google.com
+- jaredkidd@google.com
+- kimtony@google.com
+- maverickm@google.com
+- warrenwright@google.com

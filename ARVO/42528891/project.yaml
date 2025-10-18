@@ -1,0 +1,6 @@
+auto_ccs:
+- p.antoine@catenacyber.fr
+homepage: https://developer.trustedfirmware.org/w/mbed-tls/
+language: c++
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42528891.git
+primary_contact: mbed-tls-security@lists.trustedfirmware.org

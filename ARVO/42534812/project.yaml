@@ -1,0 +1,16 @@
+auto_ccs:
+- security@eclipse.org
+- rogerlight@gmail.com
+fuzzing_engines:
+- afl
+- honggfuzz
+- libfuzzer
+homepage: https://mosquitto.org/
+language: c
+main_repo: https://github.com/shellphish-support-syndicate/shellphish-arvo-42534812.git
+primary_contact: roger@atchoo.org
+sanitizers:
+- address
+- memory:
+    experimental: true
+- undefined
